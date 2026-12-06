@@ -60,19 +60,19 @@ I run a hobby server in my free time, where I host various services.
 
 - [nelmio/NelmioApiDocBundle](https://github.com/nelmio/NelmioApiDocBundle) (1 month ago)
 - [api-platform/core](https://github.com/api-platform/core) (10 months ago)
-- [symfony/symfony](https://github.com/symfony/symfony) (11 months ago)
+- [symfony/symfony](https://github.com/symfony/symfony) (1 year ago)
 
 ## 🔨 My recent Pull Requests
 
 - [ci(ui): pnpm &amp; verify generated UI files](https://github.com/nelmio/NelmioApiDocBundle/pull/2802) on [nelmio/NelmioApiDocBundle](https://github.com/nelmio/NelmioApiDocBundle) (2 months ago)
 - [feat: support Symfony&#39;s `#[Serialize]` attribute](https://github.com/nelmio/NelmioApiDocBundle/pull/2801) on [nelmio/NelmioApiDocBundle](https://github.com/nelmio/NelmioApiDocBundle) (2 months ago)
-- [fix(model-registry): reserve generated schema names against nested registrations](https://github.com/nelmio/NelmioApiDocBundle/pull/2800) on [nelmio/NelmioApiDocBundle](https://github.com/nelmio/NelmioApiDocBundle) (2 months ago)
-- [ci(dependabot): fix missing commit prefix for releases](https://github.com/nelmio/NelmioApiDocBundle/pull/2797) on [nelmio/NelmioApiDocBundle](https://github.com/nelmio/NelmioApiDocBundle) (2 months ago)
+- [fix(model-registry): reserve generated schema names against nested registrations](https://github.com/nelmio/NelmioApiDocBundle/pull/2800) on [nelmio/NelmioApiDocBundle](https://github.com/nelmio/NelmioApiDocBundle) (3 months ago)
+- [ci(dependabot): fix missing commit prefix for releases](https://github.com/nelmio/NelmioApiDocBundle/pull/2797) on [nelmio/NelmioApiDocBundle](https://github.com/nelmio/NelmioApiDocBundle) (3 months ago)
 - [refactor(type-describer): extract uid, date-time and translatable describers](https://github.com/nelmio/NelmioApiDocBundle/pull/2794) on [nelmio/NelmioApiDocBundle](https://github.com/nelmio/NelmioApiDocBundle) (3 months ago)
 
 ## 📦 My recent release contributions
 
-- [api-platform/core **(v5.0.11)**](https://github.com/api-platform/core/releases/tag/v5.0.11) (1 day ago)
+- [api-platform/core **(v5.0.11)**](https://github.com/api-platform/core/releases/tag/v5.0.11) (2 days ago)
 - [symfony/symfony **(v8.2.0)**](https://github.com/symfony/symfony/releases/tag/v8.2.0) (1 week ago)
 - [nelmio/NelmioApiDocBundle **(v5.14.0)**](https://github.com/nelmio/NelmioApiDocBundle/releases/tag/v5.14.0) (2 weeks ago)
 
