@@ -71,7 +71,7 @@ I run a hobby server in my free time, where I host various services.
 
 ## 📦 My recent release contributions
 
-- [api-platform/core **(v4.3.23)**](https://github.com/api-platform/core/releases/tag/v4.3.23) (3 days ago)
+- [api-platform/core **(v4.4.12)**](https://github.com/api-platform/core/releases/tag/v4.4.12) (today)
 - [nelmio/NelmioApiDocBundle **(v5.14.0)**](https://github.com/nelmio/NelmioApiDocBundle/releases/tag/v5.14.0) (3 weeks ago)
 
 ## ❤️ These amazing people [sponsor me](https://github.com/sponsors/DjordyKoert) (thank you!!!)
