@@ -60,7 +60,6 @@ I run a hobby server in my free time, where I host various services.
 
 - [nelmio/NelmioApiDocBundle](https://github.com/nelmio/NelmioApiDocBundle) (1 month ago)
 - [api-platform/core](https://github.com/api-platform/core) (10 months ago)
-- [symfony/symfony](https://github.com/symfony/symfony) (1 year ago)
 
 ## 🔨 My recent Pull Requests
 
@@ -72,7 +71,7 @@ I run a hobby server in my free time, where I host various services.
 
 ## 📦 My recent release contributions
 
-- [api-platform/core **(v4.3.23)**](https://github.com/api-platform/core/releases/tag/v4.3.23) (2 days ago)
+- [api-platform/core **(v4.3.23)**](https://github.com/api-platform/core/releases/tag/v4.3.23) (3 days ago)
 - [nelmio/NelmioApiDocBundle **(v5.14.0)**](https://github.com/nelmio/NelmioApiDocBundle/releases/tag/v5.14.0) (3 weeks ago)
 
 ## ❤️ These amazing people [sponsor me](https://github.com/sponsors/DjordyKoert) (thank you!!!)
