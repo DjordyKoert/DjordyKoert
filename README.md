@@ -67,11 +67,11 @@ I run a hobby server in my free time, where I host various services.
 - [feat: support Symfony&#39;s `#[Serialize]` attribute](https://github.com/nelmio/NelmioApiDocBundle/pull/2801) on [nelmio/NelmioApiDocBundle](https://github.com/nelmio/NelmioApiDocBundle) (3 months ago)
 - [fix(model-registry): reserve generated schema names against nested registrations](https://github.com/nelmio/NelmioApiDocBundle/pull/2800) on [nelmio/NelmioApiDocBundle](https://github.com/nelmio/NelmioApiDocBundle) (3 months ago)
 - [ci(dependabot): fix missing commit prefix for releases](https://github.com/nelmio/NelmioApiDocBundle/pull/2797) on [nelmio/NelmioApiDocBundle](https://github.com/nelmio/NelmioApiDocBundle) (3 months ago)
-- [refactor(type-describer): extract uid, date-time and translatable describers](https://github.com/nelmio/NelmioApiDocBundle/pull/2794) on [nelmio/NelmioApiDocBundle](https://github.com/nelmio/NelmioApiDocBundle) (3 months ago)
+- [refactor(type-describer): extract uid, date-time and translatable describers](https://github.com/nelmio/NelmioApiDocBundle/pull/2794) on [nelmio/NelmioApiDocBundle](https://github.com/nelmio/NelmioApiDocBundle) (4 months ago)
 
 ## 📦 My recent release contributions
 
-- [api-platform/core **(v4.3.24)**](https://github.com/api-platform/core/releases/tag/v4.3.24) (3 days ago)
+- [api-platform/core **(v4.3.24)**](https://github.com/api-platform/core/releases/tag/v4.3.24) (4 days ago)
 - [nelmio/NelmioApiDocBundle **(v5.14.0)**](https://github.com/nelmio/NelmioApiDocBundle/releases/tag/v5.14.0) (1 month ago)
 
 ## ❤️ These amazing people [sponsor me](https://github.com/sponsors/DjordyKoert) (thank you!!!)
